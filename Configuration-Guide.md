@@ -52,6 +52,10 @@ settings:
   platformSettings:
     Steam:
       types: [games, dlcs]
+      schedule:
+        interval: 3600 # seconds between checks
+        # OR
+        cron: "0 * * * *" # cron expression for scheduling
 ```
 
 - **Steam**:
@@ -65,6 +69,9 @@ settings:
     - `mods`: Modifications by the community.
     - `hardware`: Related gaming hardware.
     - `bundles`: Packages including games and/or other content.
+  - `schedule`: Define how frequently to check for updates.
+    - `interval`: Specify the interval in seconds between checks.
+    - `cron`: Alternatively, use a cron expression for more precise scheduling.
 
 #### Note:
 - If no specific settings are provided for a platform, default settings will be used.
