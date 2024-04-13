@@ -71,7 +71,7 @@ settings:
     - `bundles`: Packages including games and/or other content.
   - `schedule`: Define how frequently to check for updates.
     - `interval`: Specify the interval in seconds between checks.
-    - `cron`: Alternatively, use a cron expression for more precise scheduling.
+    - `cron`: Alternatively, use a [cron expression](https://crontab.cronhub.io) for more precise scheduling.
 
 #### Note:
 - If no specific settings are provided for a platform, default settings will be used.
